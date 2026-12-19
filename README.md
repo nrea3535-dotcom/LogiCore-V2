@@ -4,9 +4,7 @@ I designed this two-layer PCB in KiCad to show how six logic gates respond to th
 
 [View the schematic (PDF)](docs/schematic.pdf) · [PCB layout](docs/layout.png) · [Test guide](#test-guide)
 
-![KiCad render of the unpopulated board with two input switches on the left, six IC footprints in the center and LED positions on the right](docs/board.png)
-
-*KiCad render of the bare PCB, 146 × 102.5 mm.*
+![Assembled LogiCore V2 board with USB-C power, two switches and six logic outputs](docs/assembled.webp)
 
 ## Try it
 
@@ -22,6 +20,10 @@ Set A and B high. OR and XOR agree when only one input is high, but now OR stays
 [![Schematic showing the gate circuits, input switches and USB-C power supply](docs/schematic.png)](docs/schematic.pdf)
 
 ## PCB layout
+
+![KiCad render of the unpopulated board with two input switches on the left, six IC footprints in the center and LED positions on the right](docs/board.png)
+
+*KiCad render of the bare PCB, 146 × 102.5 mm.*
 
 The rows follow the signal path from left to right. Each gate's IC, resistor, LED and output test point share a row. Red traces are on the front copper layer and blue traces are on the back.
 
